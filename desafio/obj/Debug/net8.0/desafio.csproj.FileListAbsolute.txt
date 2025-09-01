@@ -1,0 +1,4 @@
+C:\Users\429657624\Documents\desafio\obj\Debug\net8.0\desafio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\429657624\Documents\desafio\obj\Debug\net8.0\desafio.AssemblyInfoInputs.cache
+C:\Users\429657624\Documents\desafio\obj\Debug\net8.0\desafio.AssemblyInfo.cs
+C:\Users\429657624\Documents\desafio\obj\Debug\net8.0\desafio.csproj.CoreCompileInputs.cache
